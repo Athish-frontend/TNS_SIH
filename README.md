@@ -98,7 +98,3 @@ The project includes a Streamlit dashboard implementation designed to:
 - Display transaction-level prediction results.
 - Show flagged transactions and their top contributing features.
 - Allow users to download the prediction results.
-
-The dashboard is intended for anomaly review and does not independently confirm fraud.
-
-### Implementation Summary
